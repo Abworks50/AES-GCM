@@ -1,0 +1,12 @@
+[BUG]: no found input "decrypt.py"
+
+## Command Line
+C:\Users\abhis\anaconda3\envs\myenv2\Scripts\pyarmor gen decrypt.py predict.py
+
+## Environments
+Python 3.12.7
+Pyarmor 9.1.9 (trial), 000000, non-profits
+Platform windows.x86_64
+Native windows.amd64
+Home C:\Users\abhis\.pyarmor
+
